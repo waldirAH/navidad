@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Navidad 2025!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- The New Fireworks Canvas -->
+    <canvas id="fx"></canvas>
+    <div class="shade"></div>
+
+    <!-- Shared SVG Definitions -->
+    <svg style="position: absolute; width: 0; height: 0; overflow: hidden;" aria-hidden="true">
+        <defs>
+            <linearGradient id="treeGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2e8b57" />
+                <stop offset="100%" stop-color="#0f4d26" />
+            </linearGradient>
+            <linearGradient id="bellGradient" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffd700" />
+                <stop offset="100%" stop-color="#b8860b" />
+            </linearGradient>
+        </defs>
+    </svg>
+
+    <!-- Hanging Decorations (Visible on Login) -->
+    <div class="decorations" id="decorations">
+        <!-- 15 Ornaments restored for detail -->
+        <div class="ornament-container" style="left: 2%; animation-delay: 0s;">
+            <div class="string" style="height: 100px;"></div>
+            <div class="shape ball gold"></div>
+        </div>
+        <div class="ornament-container" style="left: 8%; animation-delay: 1.2s;">
+            <div class="string" style="height: 150px;"></div>
+            <div class="shape tree"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L2 22h20L12 2z" fill="#165B33" />
+                    <path d="M12 2L2 22h20L12 2z" fill="url(#treeGradient)" />
+                    <circle cx="12" cy="8" r="1.5" fill="#ffd700" />
+                    <circle cx="8" cy="16" r="1.5" fill="#d42426" />
+                    <circle cx="16" cy="16" r="1.5" fill="#d42426" />
+                </svg></div>
+        </div>
+        <div class="ornament-container" style="left: 14%; animation-delay: 0.5s;">
+            <div class="string" style="height: 120px;"></div>
+            <div class="shape bell"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"
+                        fill="url(#bellGradient)" />
+                </svg></div>
+        </div>
+        <div class="ornament-container" style="left: 20%; animation-delay: 2s;">
+            <div class="string" style="height: 80px;"></div>
+            <div class="shape ball red"></div>
+        </div>
+        <div class="ornament-container" style="left: 26%; animation-delay: 0.8s;">
+            <div class="string" style="height: 140px;"></div>
+            <div class="shape ball gold"></div>
+        </div>
+        <div class="ornament-container" style="left: 32%; animation-delay: 1.5s;">
+            <div class="string" style="height: 110px;"></div>
+            <div class="shape tree"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L2 22h20L12 2z" fill="#165B33" />
+                    <path d="M12 2L2 22h20L12 2z" fill="url(#treeGradient)" />
+                    <circle cx="12" cy="8" r="1.5" fill="#ffd700" />
+                    <circle cx="8" cy="16" r="1.5" fill="#d42426" />
+                    <circle cx="16" cy="16" r="1.5" fill="#d42426" />
+                </svg></div>
+        </div>
+        <div class="ornament-container" style="left: 38%; animation-delay: 0.3s;">
+            <div class="string" style="height: 160px;"></div>
+            <div class="shape bell"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"
+                        fill="url(#bellGradient)" />
+                </svg></div>
+        </div>
+        <div class="ornament-container" style="left: 44%; animation-delay: 1.8s;">
+            <div class="string" style="height: 90px;"></div>
+            <div class="shape ball red"></div>
+        </div>
+        <div class="ornament-container" style="left: 50%; animation-delay: 0.6s;">
+            <div class="string" style="height: 130px;"></div>
+            <div class="shape ball gold"></div>
+        </div>
+        <div class="ornament-container" style="left: 56%; animation-delay: 1.1s;">
+            <div class="string" style="height: 100px;"></div>
+            <div class="shape tree"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L2 22h20L12 2z" fill="#165B33" />
+                    <path d="M12 2L2 22h20L12 2z" fill="url(#treeGradient)" />
+                    <circle cx="12" cy="8" r="1.5" fill="#ffd700" />
+                    <circle cx="8" cy="16" r="1.5" fill="#d42426" />
+                    <circle cx="16" cy="16" r="1.5" fill="#d42426" />
+                </svg></div>
+        </div>
+        <div class="ornament-container" style="left: 62%; animation-delay: 2.2s;">
+            <div class="string" style="height: 140px;"></div>
+            <div class="shape bell"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"
+                        fill="url(#bellGradient)" />
+                </svg></div>
+        </div>
+        <div class="ornament-container" style="left: 68%; animation-delay: 0.4s;">
+            <div class="string" style="height: 110px;"></div>
+            <div class="shape ball red"></div>
+        </div>
+        <div class="ornament-container" style="left: 76%; animation-delay: 1.6s;">
+            <div class="string" style="height: 150px;"></div>
+            <div class="shape ball gold"></div>
+        </div>
+        <div class="ornament-container" style="left: 84%; animation-delay: 0.9s;">
+            <div class="string" style="height: 90px;"></div>
+            <div class="shape tree"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L2 22h20L12 2z" fill="#165B33" />
+                    <path d="M12 2L2 22h20L12 2z" fill="url(#treeGradient)" />
+                    <circle cx="12" cy="8" r="1.5" fill="#ffd700" />
+                    <circle cx="8" cy="16" r="1.5" fill="#d42426" />
+                    <circle cx="16" cy="16" r="1.5" fill="#d42426" />
+                </svg></div>
+        </div>
+        <div class="ornament-container" style="left: 92%; animation-delay: 1.3s;">
+            <div class="string" style="height: 120px;"></div>
+            <div class="shape bell"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"
+                        fill="url(#bellGradient)" />
+                </svg></div>
+        </div>
+    </div>
+
+    <!-- Login Section (Kept intact logic) -->
+    <section id="login-section" class="glass-panel active">
+        <h1>Bienvenido</h1>
+        <p class="subtitle">Continúa para abrir tu regalo</p>
+
+        <form id="login-form">
+            <div class="input-group">
+                <label for="username">Tu Nombre</label>
+                <input type="text" id="username" placeholder="Ej. María" required autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label for="year">Año</label>
+                <input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" id="year" placeholder="2025"
+                    required autocomplete="off">
+            </div>
+
+            <div id="error-msg" class="error-msg hidden">El año debe ser 2025 🎄</div>
+
+            <button type="submit" class="btn-primary">Abrir Regalo 🎁</button>
+        </form>
+    </section>
+
+    <!-- The New Card Logic from Snippet -->
+    <main class="card" id="card-section">
+        <div class="badge">🎄 25 de Diciembre</div>
+        <h1 id="card-title">¡Feliz Navidad! ✨</h1>
+
+        <div class="card-message">
+            <p class="main-text">Que la magia de esta noche ilumine tu corazón y traiga paz, amor y prosperidad a tu
+                vida.</p>
+            <div class="icons-row">
+                <span title="Navidad">🎄</span>
+                <span title="Campanas">🔔</span>
+                <span title="Duende Navideño">🎅</span>
+                <span title="Los Andes">🦙</span>
+            </div>
+            <p class="sub-text">"Entre luces infinitas y un abrazo eterno."</p>
+        </div>
+
+        <div class="card-footer-line">
+            <small>Con mucho cariño,</small>
+            <p class="signature-text">Tu Amigo Secreto</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
